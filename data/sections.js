@@ -13,7 +13,10 @@ window.ESDB_REGULATORY = {
       "sectionId": "GSM6758285_P22_ATAC_RNA",
       "sectionLabel": "P22 mouse brain · GSM6758285",
       "peakSignal": "ATAC",
-      "spotCount": 9215
+      "geneSignal": "RNA",
+      "spotCount": 9215,
+      "geneCount": 11538,
+      "linkCount": 59125
     },
     {
       "id": "melanoma",
@@ -28,7 +31,10 @@ window.ESDB_REGULATORY = {
       "sectionId": "SCP2176_melanoma",
       "sectionLabel": "Human melanoma",
       "peakSignal": "ATAC",
-      "spotCount": 1992
+      "geneSignal": "RNA",
+      "spotCount": 1992,
+      "geneCount": 9747,
+      "linkCount": 19899
     },
     {
       "id": "p21",
@@ -44,7 +50,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P21 brain · GSM6043256",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2500
+      "spotCount": 2500,
+      "geneCount": 14221,
+      "linkCount": 91152
     },
     {
       "id": "MISAR_E18_5-S2",
@@ -60,7 +68,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E18.5-S2",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2248
+      "spotCount": 2248,
+      "geneCount": 13885,
+      "linkCount": 47023
     },
     {
       "id": "MISAR_E11_0-S1",
@@ -76,7 +86,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E11.0-S1",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 1263
+      "spotCount": 1263,
+      "geneCount": 10785,
+      "linkCount": 25564
     },
     {
       "id": "MISAR_E11_0-S2",
@@ -92,7 +104,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E11.0-S2",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 1353
+      "spotCount": 1353,
+      "geneCount": 9788,
+      "linkCount": 19869
     },
     {
       "id": "MISAR_E13_5-S1",
@@ -108,7 +122,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E13.5-S1",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 1777
+      "spotCount": 1777,
+      "geneCount": 13796,
+      "linkCount": 58688
     },
     {
       "id": "MISAR_E13_5-S2",
@@ -124,7 +140,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E13.5-S2",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2183
+      "spotCount": 2183,
+      "geneCount": 16643,
+      "linkCount": 68758
     },
     {
       "id": "MISAR_E15_5-S1",
@@ -140,7 +158,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E15.5-S1",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 1949
+      "spotCount": 1949,
+      "geneCount": 15285,
+      "linkCount": 78888
     },
     {
       "id": "MISAR_E15_5-S2",
@@ -156,7 +176,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E15.5-S2",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 1939
+      "spotCount": 1939,
+      "geneCount": 13837,
+      "linkCount": 49427
     },
     {
       "id": "MISAR_E18_5-S1",
@@ -172,7 +194,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E18.5-S1",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2129
+      "spotCount": 2129,
+      "geneCount": 16167,
+      "linkCount": 59099
     },
     {
       "id": "GSM5238385_ME11_50um",
@@ -188,7 +212,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "ME11.50um · GSM5238385",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2162
+      "spotCount": 2162,
+      "geneCount": 14384,
+      "linkCount": 94417
     },
     {
       "id": "GSM5238386_ME13_50um",
@@ -204,7 +230,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "ME13.50um · GSM5238386",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2275
+      "spotCount": 2275,
+      "geneCount": 14173,
+      "linkCount": 97574
     },
     {
       "id": "GSM5238387_ME13_50um_2",
@@ -220,7 +248,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "ME13.50um 2 · GSM5238387",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2201
+      "spotCount": 2201,
+      "geneCount": 14423,
+      "linkCount": 94303
     },
     {
       "id": "GSM5238388_Tonsil_20um",
@@ -236,7 +266,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Tonsil 20um · GSM5238388",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2488
+      "spotCount": 2488,
+      "geneCount": 10391,
+      "linkCount": 25633
     },
     {
       "id": "GSM6043255_ME11_20um",
@@ -252,7 +284,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "ME11.20um · GSM6043255",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2099
+      "spotCount": 2099,
+      "geneCount": 14250,
+      "linkCount": 95647
     },
     {
       "id": "GSM6704979_P22_H3K27ac",
@@ -268,7 +302,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P22 H3K27ac · GSM6704979",
       "geneSignal": "RNA",
       "peakSignal": "H3K27ac",
-      "spotCount": 9370
+      "spotCount": 9370,
+      "geneCount": 12216,
+      "linkCount": 53964
     },
     {
       "id": "GSM6619659_220327_A1",
@@ -284,7 +320,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220327 A1 · GSM6619659",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 3274
+      "spotCount": 3274,
+      "geneCount": 15688,
+      "linkCount": 122500
     },
     {
       "id": "GSM6619660_220327_A2",
@@ -300,7 +338,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220327 A2 · GSM6619660",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 3903
+      "spotCount": 3903,
+      "geneCount": 15711,
+      "linkCount": 121943
     },
     {
       "id": "GSM6619661_220403_A2",
@@ -316,7 +356,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220403 A2 · GSM6619661",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 3160
+      "spotCount": 3160,
+      "geneCount": 15001,
+      "linkCount": 105709
     },
     {
       "id": "GSM6619662_220403_B2",
@@ -332,7 +374,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220403 B2 · GSM6619662",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2970
+      "spotCount": 2970,
+      "geneCount": 15414,
+      "linkCount": 115724
     },
     {
       "id": "GSM6619663_220403_C2",
@@ -348,7 +392,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220403 C2 · GSM6619663",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2246
+      "spotCount": 2246,
+      "geneCount": 15997,
+      "linkCount": 124260
     },
     {
       "id": "GSM6619664_220403_D2",
@@ -364,7 +410,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220403 D2 · GSM6619664",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2234
+      "spotCount": 2234,
+      "geneCount": 15818,
+      "linkCount": 118189
     },
     {
       "id": "Solid_BRCA_220327_C1",
@@ -380,7 +428,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220327 C1",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 3538
+      "spotCount": 3538,
+      "geneCount": 13363,
+      "linkCount": 75082
     },
     {
       "id": "Solid_BRCA_220327_D2",
@@ -396,7 +446,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "220327 D2",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 3533
+      "spotCount": 3533,
+      "geneCount": 13381,
+      "linkCount": 75134
     },
     {
       "id": "GSM6801813_E13_50um",
@@ -412,7 +464,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E13.50um · GSM6801813",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2187
+      "spotCount": 2187,
+      "geneCount": 5912,
+      "linkCount": 10005
     },
     {
       "id": "GSM6204624_E13_25um",
@@ -428,7 +482,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "E13.25um · GSM6204624",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8886
+      "spotCount": 8886,
+      "geneCount": 10833,
+      "linkCount": 29815
     },
     {
       "id": "GSM6204623_P21_20um",
@@ -444,7 +500,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P21 20um · GSM6204623",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2373
+      "spotCount": 2373,
+      "geneCount": 10327,
+      "linkCount": 31681
     },
     {
       "id": "GSM6758284_P21_rep_20um",
@@ -460,7 +518,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P21 rep 20um · GSM6758284",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2498
+      "spotCount": 2498,
+      "geneCount": 11187,
+      "linkCount": 44854
     },
     {
       "id": "GSM6206884_Human_Hippocampus_50um",
@@ -476,7 +536,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human Hippocampus 50um · GSM6206884",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2500
+      "spotCount": 2500,
+      "geneCount": 6825,
+      "linkCount": 11903
     },
     {
       "id": "GSM6204621_P21_H3K27ac",
@@ -492,7 +554,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P21 H3K27ac · GSM6204621",
       "geneSignal": "RNA",
       "peakSignal": "H3K27ac",
-      "spotCount": 2387
+      "spotCount": 2387,
+      "geneCount": 7562,
+      "linkCount": 15821
     },
     {
       "id": "GSM6704977_P21_rep_H3K27ac",
@@ -508,7 +572,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "P21 rep H3K27ac · GSM6704977",
       "geneSignal": "RNA",
       "peakSignal": "H3K27ac",
-      "spotCount": 2499
+      "spotCount": 2499,
+      "geneCount": 7666,
+      "linkCount": 17001
     },
     {
       "id": "GSM8579950_SPACE_MB",
@@ -524,7 +590,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "MB · GSM8579950",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 4057
+      "spotCount": 4057,
+      "geneCount": 6971,
+      "linkCount": 11019
     },
     {
       "id": "GSM8579952_SPACE_GBM",
@@ -540,7 +608,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "GBM · GSM8579952",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 2768
+      "spotCount": 2768,
+      "geneCount": 12738,
+      "linkCount": 25844
     },
     {
       "id": "GSM8831023_FF_1",
@@ -556,7 +626,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FF 1 · GSM8831023",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2406
+      "spotCount": 2406,
+      "geneCount": 11668,
+      "linkCount": 39306
     },
     {
       "id": "GSM8831024_FF_2",
@@ -572,7 +644,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FF 2 · GSM8831024",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2246
+      "spotCount": 2246,
+      "geneCount": 11221,
+      "linkCount": 33526
     },
     {
       "id": "GSM8831025_FF_3",
@@ -588,7 +662,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FF 3 · GSM8831025",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2060
+      "spotCount": 2060,
+      "geneCount": 7841,
+      "linkCount": 15248
     },
     {
       "id": "GSM8831026_FFPE_S4_1",
@@ -604,7 +680,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S4 1 · GSM8831026",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2117
+      "spotCount": 2117,
+      "geneCount": 1420,
+      "linkCount": 1519
     },
     {
       "id": "GSM8831027_FFPE_S4_2",
@@ -620,7 +698,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S4 2 · GSM8831027",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2030
+      "spotCount": 2030,
+      "geneCount": 6371,
+      "linkCount": 10244
     },
     {
       "id": "GSM8831028_FFPE_S5_1",
@@ -636,7 +716,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S5 1 · GSM8831028",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1886
+      "spotCount": 1886,
+      "geneCount": 7708,
+      "linkCount": 13900
     },
     {
       "id": "GSM8831029_FFPE_S5_2",
@@ -652,7 +734,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S5 2 · GSM8831029",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1858
+      "spotCount": 1858,
+      "geneCount": 6565,
+      "linkCount": 10877
     },
     {
       "id": "GSM8831030_FFPE_S6_1",
@@ -668,7 +752,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S6 1 · GSM8831030",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1930
+      "spotCount": 1930,
+      "geneCount": 7866,
+      "linkCount": 14812
     },
     {
       "id": "GSM8831031_FFPE_S6_2",
@@ -684,7 +770,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S6 2 · GSM8831031",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1938
+      "spotCount": 1938,
+      "geneCount": 7219,
+      "linkCount": 12621
     },
     {
       "id": "GSM8831032_FFPE_S7_1",
@@ -700,7 +788,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S7 1 · GSM8831032",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1669
+      "spotCount": 1669,
+      "geneCount": 3575,
+      "linkCount": 4447
     },
     {
       "id": "GSM8831033_FFPE_S7_2",
@@ -716,7 +806,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S7 2 · GSM8831033",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2035
+      "spotCount": 2035,
+      "geneCount": 2760,
+      "linkCount": 3227
     },
     {
       "id": "GSM8831034_FFPE_S8_1",
@@ -732,7 +824,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S8 1 · GSM8831034",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1941
+      "spotCount": 1941,
+      "geneCount": 2923,
+      "linkCount": 3437
     },
     {
       "id": "GSM8831035_FFPE_S8_2",
@@ -748,7 +842,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "FFPE S8 2 · GSM8831035",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 1750
+      "spotCount": 1750,
+      "geneCount": 1766,
+      "linkCount": 1951
     },
     {
       "id": "GSM8831036_Human_cerebellum_50um",
@@ -764,7 +860,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human cerebellum 50um · GSM8831036",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2483
+      "spotCount": 2483,
+      "geneCount": 4355,
+      "linkCount": 7963
     },
     {
       "id": "GSM8831037_Human_thymus_50um_1",
@@ -780,7 +878,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human thymus 50um 1 · GSM8831037",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2448
+      "spotCount": 2448,
+      "geneCount": 8450,
+      "linkCount": 28017
     },
     {
       "id": "GSM8831038_Human_thymus_50um_2",
@@ -796,7 +896,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human thymus 50um 2 · GSM8831038",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2478
+      "spotCount": 2478,
+      "geneCount": 3115,
+      "linkCount": 4528
     },
     {
       "id": "GSM8831039_Human_thymus_10um",
@@ -812,7 +914,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human thymus 10um · GSM8831039",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 46063
+      "spotCount": 46063,
+      "geneCount": 11734,
+      "linkCount": 65410
     },
     {
       "id": "GSM8831040_Human_melanoma_50um",
@@ -828,7 +932,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "Human melanoma 50um · GSM8831040",
       "geneSignal": "gene activity",
       "peakSignal": "ATAC",
-      "spotCount": 2426
+      "spotCount": 2426,
+      "geneCount": 4318,
+      "linkCount": 6396
     },
     {
       "id": "GSM9248990_ARP_00_P0S1",
@@ -844,7 +950,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "00 P0S1 · GSM9248990",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 6496
+      "spotCount": 6496,
+      "geneCount": 14420,
+      "linkCount": 67741
     },
     {
       "id": "GSM9248991_ARP_00_P0S2",
@@ -860,7 +968,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "00 P0S2 · GSM9248991",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 25634
+      "spotCount": 25634,
+      "geneCount": 15133,
+      "linkCount": 98591
     },
     {
       "id": "GSM9248992_ARP_00_P0S3",
@@ -876,7 +986,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "00 P0S3 · GSM9248992",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 6875
+      "spotCount": 6875,
+      "geneCount": 15278,
+      "linkCount": 58341
     },
     {
       "id": "GSM9248993_ARP_00_P0S4",
@@ -892,7 +1004,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "00 P0S4 · GSM9248993",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 6331
+      "spotCount": 6331,
+      "geneCount": 11203,
+      "linkCount": 31964
     },
     {
       "id": "GSM9248994_ARP_01_P2S1",
@@ -908,7 +1022,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "01 P2S1 · GSM9248994",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 7131
+      "spotCount": 7131,
+      "geneCount": 10243,
+      "linkCount": 23730
     },
     {
       "id": "GSM9248995_ARP_01_P2S2",
@@ -924,7 +1040,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "01 P2S2 · GSM9248995",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 28463
+      "spotCount": 28463,
+      "geneCount": 12701,
+      "linkCount": 47093
     },
     {
       "id": "GSM9248996_ARP_01_P2S3",
@@ -940,7 +1058,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "01 P2S3 · GSM9248996",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 7122
+      "spotCount": 7122,
+      "geneCount": 7141,
+      "linkCount": 12595
     },
     {
       "id": "GSM9248997_ARP_02_P5S1",
@@ -956,7 +1076,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "02 P5S1 · GSM9248997",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 7794
+      "spotCount": 7794,
+      "geneCount": 10769,
+      "linkCount": 26623
     },
     {
       "id": "GSM9248998_ARP_02_P5S2",
@@ -972,7 +1094,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "02 P5S2 · GSM9248998",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 28545
+      "spotCount": 28545,
+      "geneCount": 14495,
+      "linkCount": 88638
     },
     {
       "id": "GSM9248999_ARP_02_P5S3",
@@ -988,7 +1112,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "02 P5S3 · GSM9248999",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 9426
+      "spotCount": 9426,
+      "geneCount": 14758,
+      "linkCount": 65309
     },
     {
       "id": "GSM9249000_ARP_03_P7S2",
@@ -1004,7 +1130,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "03 P7S2 · GSM9249000",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 29432
+      "spotCount": 29432,
+      "geneCount": 14837,
+      "linkCount": 95278
     },
     {
       "id": "GSM9249001_ARP_04_P10S1",
@@ -1020,7 +1148,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "04 P10S1 · GSM9249001",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 7447
+      "spotCount": 7447,
+      "geneCount": 12292,
+      "linkCount": 34520
     },
     {
       "id": "GSM9249002_ARP_04_P10S2",
@@ -1036,7 +1166,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "04 P10S2 · GSM9249002",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 41289
+      "spotCount": 41289,
+      "geneCount": 13527,
+      "linkCount": 86462
     },
     {
       "id": "GSM9249003_ARP_04_P10S3",
@@ -1052,7 +1184,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "04 P10S3 · GSM9249003",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 5845
+      "spotCount": 5845,
+      "geneCount": 7499,
+      "linkCount": 12838
     },
     {
       "id": "GSM9249004_ARP_05_P21S1",
@@ -1068,7 +1202,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "05 P21S1 · GSM9249004",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8988
+      "spotCount": 8988,
+      "geneCount": 11705,
+      "linkCount": 36307
     },
     {
       "id": "GSM9249005_ARP_05_P21S2",
@@ -1084,7 +1220,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "05 P21S2 · GSM9249005",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 34448
+      "spotCount": 34448,
+      "geneCount": 13605,
+      "linkCount": 80212
     },
     {
       "id": "GSM9249006_ARP_05_P21S3",
@@ -1100,7 +1238,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "05 P21S3 · GSM9249006",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 9611
+      "spotCount": 9611,
+      "geneCount": 12717,
+      "linkCount": 49221
     },
     {
       "id": "GSM9249007_ARP_06_LPC5S1",
@@ -1116,7 +1256,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "06 LPC5S1 · GSM9249007",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8736
+      "spotCount": 8736,
+      "geneCount": 10681,
+      "linkCount": 26845
     },
     {
       "id": "GSM9249008_ARP_06_LPC5S2",
@@ -1132,7 +1274,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "06 LPC5S2 · GSM9249008",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8169
+      "spotCount": 8169,
+      "geneCount": 10929,
+      "linkCount": 28983
     },
     {
       "id": "GSM9249009_ARP_07_LPC10S1",
@@ -1148,7 +1292,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "07 LPC10S1 · GSM9249009",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8180
+      "spotCount": 8180,
+      "geneCount": 12492,
+      "linkCount": 45428
     },
     {
       "id": "GSM9249010_ARP_07_LPC10S2",
@@ -1164,7 +1310,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "07 LPC10S2 · GSM9249010",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8928
+      "spotCount": 8928,
+      "geneCount": 12012,
+      "linkCount": 39768
     },
     {
       "id": "GSM9249011_ARP_08_LPC21S1",
@@ -1180,7 +1328,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "08 LPC21S1 · GSM9249011",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8485
+      "spotCount": 8485,
+      "geneCount": 10956,
+      "linkCount": 29509
     },
     {
       "id": "GSM9249012_ARP_08_LPC21S2",
@@ -1196,7 +1346,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "08 LPC21S2 · GSM9249012",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8258
+      "spotCount": 8258,
+      "geneCount": 12157,
+      "linkCount": 38649
     },
     {
       "id": "GSM9249017_ARP_LPC5_Saggital",
@@ -1212,7 +1364,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "LPC5 Saggital · GSM9249017",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 9403
+      "spotCount": 9403,
+      "geneCount": 11956,
+      "linkCount": 42908
     },
     {
       "id": "NeMO_ARP_11_Second",
@@ -1228,7 +1382,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "11 Second",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 8852
+      "spotCount": 8852,
+      "geneCount": 13804,
+      "linkCount": 39196
     },
     {
       "id": "NeMO_ARP_12_Third",
@@ -1244,7 +1400,9 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "12 Third",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 6412
+      "spotCount": 6412,
+      "geneCount": 4746,
+      "linkCount": 6785
     },
     {
       "id": "NeMO_ARP_13_Infancy",
@@ -1260,8 +1418,10 @@ window.ESDB_REGULATORY = {
       "sectionLabel": "13 Infancy",
       "geneSignal": "RNA",
       "peakSignal": "ATAC",
-      "spotCount": 9595
+      "spotCount": 9595,
+      "geneCount": 10414,
+      "linkCount": 20594
     }
-  ]
+  ],
+  "searchGeneCount": 35055
 };
-window.ESDB_DATA = {"sources":[{"label":"Hong et al. 2025 · eSpatial","url":"https://www.nature.com/articles/s41467-025-60482-1"},{"label":"Zhang et al. 2023 · Spatial ATAC–RNA","url":"https://www.nature.com/articles/s41586-023-05795-1"},{"label":"GEO · P22 RNA and spatial files","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6753043"},{"label":"GEO · P22 ATAC fragments","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6758285"}]};
