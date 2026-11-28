@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f6f8fb" name="theme-color"/>
+<meta content="Explore spatial epigenomics, P22 mouse brain tissue, and published eSpatial enhancer–gene associations." name="description"/>
+<title>eSpatial DB · Spatial epigenomics database</title>
+<link href="styles.css?v=20261119-choices" rel="stylesheet"/>
+<link href="regulatory-viewer.css?v=domain-controls-20261128-01" rel="stylesheet"/>
+<link href="choice-controls.css?v=cre-pattern-selection-20261120-01" rel="stylesheet"/>
+
+
+<script defer="" src="data/sections.js"></script>
+
+<script defer="" src="app.js?v=tissue-heading-20261128-01"></script>
+</head>
+<body>
+<header class="app-header">
+<div class="header-inner">
+<a aria-label="eSpatial DB home" class="brand" href="#home">
+<span>eSpatial<span class="brand-db"> DB</span><small>Spatial epigenomics database</small></span>
+</a>
+<nav aria-label="Main navigation" class="top-nav"><a aria-current="page" class="active" data-route="home" href="#home">Home</a><a data-route="search" href="#search">Search</a><a data-route="browse" href="#browse">Browse</a><a data-route="spatial" href="#spatial">Section</a><a data-route="download" href="#download">Download</a><a data-route="help" href="#help">Help</a></nav>
+</div>
+</header>
+<main>
+<section aria-label="Home" class="route-page home-page" data-page="home" id="page-home">
+<div class="home-hero">
+<div class="hero-copy">
+<h1>Explore the <strong class="hero-code">spatial enhancer code</strong> across <strong class="hero-datasets">spatial epigenomic datasets</strong></h1>
+<p class="hero-description">eSpatialDB applies eSpatial to public spatial epigenomic datasets to map how distinct combinations of candidate enhancers are associated with the same gene in different tissue domains.</p>
+<div aria-label="Collection statistics" class="home-stats">
+<div><strong>81</strong><span>Spatial ATAC-seq sections</span></div>
+<div><strong>541,815</strong><span>Spots</span></div>
+<div><strong>15 / 66</strong><span>Human / mouse</span></div>
+<div><strong>61</strong><span>Other spatial epigenomic sections</span></div>
+</div>
+</div>
+<figure class="hero-preview enhancer-code-preview">
+<picture>
+<source media="(max-width: 580px)" srcset="assets/spatial-enhancer-code-mobile-d3-final.svg"/>
+<img alt="Paired spatial ATAC and RNA matrices, enhancer clusters, and domain heatmaps illustrate spatial patterns of enhancers. Tissue maps and a dot plot show gene expression and enhancer accessibility across D1, D2 and D3. The dashed D3 outline marks a region without expression of the illustrated gene." class="enhancer-code-image" height="770" src="assets/spatial-enhancer-code-d3-final.svg" width="1440"/>
+</picture>
+</figure>
+</div>
+<section aria-labelledby="home-explore-title" class="home-explore"><div class="home-section-heading"><h2 id="home-explore-title">Explore eSpatial DB</h2><p>From a gene of interest to its spatial regulatory context.</p></div><div class="entry-cards">
+<a class="entry-card" data-results-tab="scre" href="#search"><span class="entry-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 4c14 0 0 16 14 16M19 4C5 4 19 20 5 20M8 6h8M9 10h6M9 14h6M8 18h8"></path></svg></span><h3>Search the catalog</h3><p>Find tissue sections by dataset or sample accession and access the published P22 study.</p><span class="card-link">Search →</span></a>
+<a class="entry-card" href="#browse"><span class="entry-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16" rx="3" width="16" x="4" y="4"></rect><path d="M9 4v16M15 4v16M4 9h16M4 15h16"></path></svg></span><h3>Browse datasets</h3><p>Find tissue sections by dataset, technology, or species.</p><span class="card-link">Browse sections →</span></a>
+<a class="entry-card" href="#download"><span class="entry-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5"></path></svg></span><h3>Access the data</h3><p>Download the public catalog of tissue sections and assay metadata.</p><span class="card-link">Browse downloads <span aria-hidden="true">→</span></span></a>
+</div></section>
+</section>
+<section aria-labelledby="browse-title" class="route-page" data-page="browse" hidden="" id="page-browse">
+<div class="page-heading"><p class="eyebrow">DATA COLLECTION</p><h1 id="browse-title">Browse datasets</h1></div>
+<section aria-label="Dataset sections" class="completed-collection">
+<div class="completed-filters">
+<label>Dataset or section<input id="completed-dataset-search" placeholder="Search datasets or sections" type="search"/></label>
+<label>Technology<select id="completed-technology"></select></label>
+<label>Species<select id="completed-species"><option value="">All species</option><option>Mus musculus</option><option>Homo sapiens</option></select></label>
+</div>
+<div class="download-table-wrap"><table class="download-table"><thead><tr><th>Dataset</th><th>Section</th><th>Species / genome</th><th>Spots</th><th>Signals</th></tr></thead><tbody id="completed-dataset-rows"></tbody></table></div>
+</section>
+</section>
+<section aria-label="Spatial explorer" class="route-page" data-page="spatial" hidden="" id="page-spatial"><div class="page-heading"><h1>Spatial gene and enhancer activity</h1><p>Spatial maps and per-section files are available on the laboratory server. The public catalog lists tissue sections, assays, genomes, and spot counts.</p><div class="dataset-card-actions"><a class="primary-button" href="#browse">Browse sections</a><a class="secondary-button" href="#search">Search the catalog</a></div></div></section>
+<section aria-labelledby="search-title" class="route-page" data-page="search" hidden="" id="page-search"><div class="page-heading"><h1>Search eSpatial DB</h1></div><section class="completed-collection"><form class="completed-filters" id="public-search-form"><label for="section-query">Dataset, section, or sample accession</label><input id="section-query" placeholder="e.g. GSM6758285" type="search"/><button class="primary-button" type="submit">Search sections</button></form></section><section class="download-section"><h2>Published P22 results</h2><p>The article and its Source Data contain the published enhancer–gene associations and spatial CRE specificity results.</p><a href="https://www.nature.com/articles/s41467-025-60482-1">Open the publication and Source Data ↗</a></section></section>
+<section aria-labelledby="download-title" class="route-page" data-page="download" hidden="" id="page-download"><div class="page-heading"><h1>Download</h1></div><section class="download-section"><h2>Section catalog</h2><p id="completed-download-summary"></p><a class="primary-button" download="" href="data/section-catalog.csv">Download section catalog (CSV)</a></section></section>
+<section aria-labelledby="help-title" class="route-page" data-page="help" hidden="" id="page-help"><div class="page-heading"><h1>Help</h1></div><section class="download-section"><h2>Find a section</h2><p>Search by dataset, section label, or sample accession in Browse. Use the technology and species filters to narrow the results.</p><a class="primary-button" href="#browse">Browse sections</a></section><section class="download-section"><h2>Data sources</h2><button class="secondary-button" id="sources-open" type="button">View sources</button></section></section>
+<footer class="page-footer"><span>© eSpatial DB <span>·</span> Spatial Epigenomics Database</span><button id="footer-sources" type="button">Huanglab@XMU <span>·</span> Data sources</button></footer>
+</main>
+<dialog class="sources-dialog" id="sources-dialog"><div class="dialog-heading"><div><p class="eyebrow">DATA PROVENANCE</p><h2>Data &amp; sources</h2></div><button aria-label="Close sources" class="icon-button" id="sources-close" type="button">×</button></div><div class="dialog-body"><p>Dataset accessions and section labels are listed in Browse.</p><a href="https://www.nature.com/articles/s41467-025-60482-1">Hong et al. · eSpatial publication and Source Data ↗</a></div></dialog>
+
+<div aria-live="polite" class="toast" hidden="" id="toast" role="status"></div>
+<noscript><div class="no-script">JavaScript is required to explore the tissue and published results.</div></noscript>
+</body>
+</html>
+
