@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="Explore spatial epigenomics, P22 mouse brain tissue, and published eSpatial enhancer–gene associations.">
+  <title>eSpatial DB · Spatial epigenomics database</title>
+  <link rel="stylesheet" href="styles.css?v=20261119-choices">
+  <link rel="stylesheet" href="regulatory-viewer.css?v=domain-controls-20261128-01">
+  <link rel="stylesheet" href="choice-controls.css?v=cre-pattern-selection-20261120-01">
+  <script defer src="data/p22-author-20261120-01/p22.js"></script>
+  <script defer src="data/author-results.js"></script>
+  <script defer src="data/p22-author-20261120-01/paper-annotations.js"></script>
+  <script defer src="data/regulatory/catalog.js"></script>
+  <script defer src="data/regulatory/20261024-0015/catalog-extension.js"></script>
+  <script defer src="data/dataset-metadata.js?v=20261108-bubbles"></script>
+  <script defer src="data/regulatory/20261117-79-01/catalog-extension.js?v=full-79-compact-20261119-02"></script>
+  <script defer src="data/dataset-sections.js?v=20261117-sections"></script>
+  <script defer src="choice-controls.js?v=domain-controls-20261128-01"></script>
+  <script defer src="app.js?v=tissue-heading-20261128-01"></script>
+  <script defer src="data/domain-bubbles/20261108/catalog.js"></script>
+  <script defer src="domain-bubbles.js?v=blank-bubbles-20261120-01"></script>
+  <script defer src="p22-native.js?v=bubble-m-units-20261120-01"></script>
+  <script defer src="regulatory-viewer.js?v=flat-linked-cres-20261128-01"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="eSpatial DB home">
+        <span>eSpatial<span class="brand-db"> DB</span><small>Spatial epigenomics database</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation"><a class="active" href="#home" data-route="home" aria-current="page">Home</a><a href="#search" data-route="search">Search</a><a href="#browse" data-route="browse">Browse</a><a href="#spatial" data-route="spatial">Section</a><a href="#download" data-route="download">Download</a><a href="#help" data-route="help">Help</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="page-home" class="route-page home-page" data-page="home" aria-label="Home">
+      <div class="home-hero">
+        <div class="hero-copy">
+          <h1>Explore the <strong class="hero-code">spatial enhancer code</strong> across <strong class="hero-datasets">spatial epigenomic datasets</strong></h1>
+          <p class="hero-description">eSpatialDB applies eSpatial to public spatial epigenomic datasets to map how distinct combinations of candidate enhancers are associated with the same gene in different tissue domains.</p>
+          <div class="home-stats" aria-label="Collection statistics">
+            <div><strong>81</strong><span>Spatial ATAC-seq sections</span></div>
+            <div><strong>541,815</strong><span>Spots</span></div>
+            <div><strong>15 / 66</strong><span>Human / mouse</span></div>
+            <div><strong>61</strong><span>Other spatial epigenomic sections</span></div>
+          </div>
+        </div>
+        <figure class="hero-preview enhancer-code-preview">
+          <picture>
+            <source media="(max-width: 580px)" srcset="assets/spatial-enhancer-code-mobile-d3-final.svg">
+            <img class="enhancer-code-image" src="assets/spatial-enhancer-code-d3-final.svg" width="1440" height="770" alt="Paired spatial ATAC and RNA matrices, enhancer clusters, and domain heatmaps illustrate spatial patterns of enhancers. Tissue maps and a dot plot show gene expression and enhancer accessibility across D1, D2 and D3. The dashed D3 outline marks a region without expression of the illustrated gene.">
+          </picture>
+        </figure>
+      </div>
+      <section class="home-explore" aria-labelledby="home-explore-title"><div class="home-section-heading"><h2 id="home-explore-title">Explore eSpatial DB</h2><p>From a gene of interest to its spatial regulatory context.</p></div><div class="entry-cards">
+        <a href="#search" class="entry-card" data-results-tab="scre"><span class="entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4c14 0 0 16 14 16M19 4C5 4 19 20 5 20M8 6h8M9 10h6M9 14h6M8 18h8"/></svg></span><h3>Enhancers &amp; genes</h3><p>Find published P22 spatial-specific enhancers by paper domain, genomic peak, and specificity, then follow their links to genes.</p><span class="card-link">Explore sCREs <span aria-hidden="true">→</span></span></a>
+        <a href="#spatial" class="entry-card"><span class="entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span><h3>Compare RNA &amp; ATAC</h3><p>Explore spatial gene and enhancer activity by dataset and section.</p><span class="card-link">Open spatial viewer <span aria-hidden="true">→</span></span></a>
+        <a href="#download" class="entry-card"><span class="entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5"/></svg></span><h3>Access the data</h3><p>Download published association tables and spatial spot coordinates.</p><span class="card-link">Browse downloads <span aria-hidden="true">→</span></span></a>
+      </div></section>
+    </section>
+
+    <section id="page-browse" class="route-page" data-page="browse" aria-labelledby="browse-title" hidden>
+      <div class="page-heading"><p class="eyebrow">DATA COLLECTION</p><h1 id="browse-title">Browse datasets</h1></div>
+      <section class="completed-collection" aria-label="Dataset sections">
+        <div class="completed-filters">
+          <label>Dataset or section<input id="completed-dataset-search" type="search" placeholder="Search datasets or sections"></label>
+          <label>Technology<select id="completed-technology"></select></label>
+          <label>Species<select id="completed-species"><option value="">All species</option><option>Mus musculus</option><option>Homo sapiens</option></select></label>
+        </div>
+        <div class="download-table-wrap"><table class="download-table"><thead><tr><th>Dataset</th><th>Section</th><th>Species / genome</th><th>Spots</th><th>Signals</th><th>Download</th></tr></thead><tbody id="completed-dataset-rows"></tbody></table></div>
+      </section>
+      
+    </section>
+
+    <section id="page-spatial" class="route-page" data-page="spatial" aria-label="Spatial explorer" hidden>
+    <div class="rv-view-tabs" role="tablist" aria-label="Spatial view"><button id="reg-view-tab" type="button" role="tab" aria-selected="true" aria-controls="reg-workspace" data-spatial-view="regulatory" class="active">Gene &amp; enhancer activity</button><button id="tissue-view-tab" type="button" role="tab" aria-selected="false" aria-controls="tissue-workspace" data-spatial-view="tissue" tabindex="-1">Tissue explorer</button></div>
+    <div class="rv-query rv-context">
+      <label class="rv-query-field">Dataset<select id="reg-dataset" aria-label="Dataset"></select></label>
+      <label class="rv-query-field">Section<select id="reg-section" aria-label="Section"></select></label>
+      <label id="reg-result-field" class="rv-query-field" hidden>Result<select id="reg-result" aria-label="Analysis result"></select></label>
+    </div>
+    <section id="reg-workspace" class="rv-section" role="tabpanel" aria-labelledby="reg-view-tab">
+      <div class="rv-header"><div><p class="eyebrow">SPATIAL REGULATION</p><h1 id="reg-title">Gene &amp; enhancer activity</h1><p id="reg-dataset-summary">Explore RNA and ATAC activity in synchronized spatial views.</p></div><span id="reg-data-badge" class="source-tag">Aligned spatial measurements</span></div>
+      <form id="reg-query-form" class="rv-query-form">
+        <div class="rv-query">
+          <label class="rv-query-field rv-gene-field">Gene symbol<input id="reg-gene" type="search" aria-label="Gene symbol" placeholder="Enter a gene symbol" autocomplete="off" spellcheck="false"></label>
+          <button id="reg-gene-submit" class="primary-button" type="submit">Explore</button>
+          <label class="rv-query-field">Signal values<select id="reg-value-layer" aria-label="Signal values"><option value="counts">Original counts</option></select></label>
+        </div>
+      </form>
+      <div id="reg-gene-examples" class="rv-gene-examples" aria-label="Example genes"></div>
+      
+      <p id="reg-status" class="rv-status" role="status" aria-live="polite">Loading the spatial activity catalog.</p>
+      <div class="rv-toolbar"><div class="tool-group"><button id="reg-zoom-out" class="icon-button" type="button" aria-label="Zoom out both activity views">−</button><output id="reg-zoom-label">Fit</output><button id="reg-zoom-in" class="icon-button" type="button" aria-label="Zoom in both activity views">+</button><button id="reg-fit" class="text-button" type="button">Fit both</button></div><label class="rv-background-opacity">Spot size <input id="reg-spot-size" aria-label="Spot size" type="range" min="25" max="250" step="25" value="100"><output id="reg-spot-size-value">100%</output></label><label class="rv-image-toggle"><input id="reg-image-visible" type="checkbox"> Tissue image</label><label class="rv-background-opacity" id="reg-image-opacity-control">Opacity <input id="reg-image-opacity" aria-label="Tissue image opacity" type="range" min="0" max="100" step="5" value="25" disabled><output id="reg-image-opacity-value">25%</output></label><button id="reg-export-values" type="button" disabled>Download values</button><button id="reg-clear-highlights" class="text-button" type="button">Clear group selection</button></div>
+      <div class="rv-workspace">
+        <div class="rv-plots">
+          <section class="rv-plot" aria-labelledby="reg-rna-title"><div class="rv-plot-header"><div><span class="rv-modality" id="reg-rna-modality">RNA</span><h2 id="reg-rna-title">Gene expression</h2><p id="reg-rna-subtitle">Select a gene</p></div><span id="reg-rna-detected" class="rv-detected"></span></div><div id="reg-rna-wrap" class="rv-canvas-wrap"><canvas id="reg-rna-canvas" class="rv-canvas" tabindex="0" aria-label="RNA spatial activity. Drag to pan and scroll to zoom both views."></canvas><div id="reg-rna-empty" class="rv-empty"><strong>Select a gene</strong><span>RNA activity will appear in its spatial coordinates.</span></div><div id="reg-rna-tooltip" class="rv-tooltip" hidden></div></div><div class="rv-legend"><span id="reg-rna-scale-label">RNA activity</span><div class="rv-scale-gradient rv-scale-rna"></div><div class="rv-scale-values"><span id="reg-rna-scale-min">0</span><span id="reg-rna-scale-max">—</span></div></div></section>
+          <section class="rv-plot" aria-labelledby="reg-atac-title"><div class="rv-plot-header"><div><span id="reg-atac-modality" class="rv-modality">ATAC</span><h2 id="reg-atac-title">Enhancer activity</h2><p id="reg-atac-subtitle">Select an enhancer</p></div><span id="reg-atac-detected" class="rv-detected"></span></div><div id="reg-atac-wrap" class="rv-canvas-wrap"><canvas id="reg-atac-canvas" class="rv-canvas" tabindex="0" aria-label="ATAC spatial activity. Drag to pan and scroll to zoom both views."></canvas><div id="reg-atac-empty" class="rv-empty"><strong>Select an enhancer</strong><span>Choose one or more associated peaks from the list.</span></div><div id="reg-atac-tooltip" class="rv-tooltip" hidden></div></div><div class="rv-legend"><span id="reg-atac-scale-label">ATAC activity</span><div class="rv-scale-gradient rv-scale-atac"></div><div class="rv-scale-values"><span id="reg-atac-scale-min">0</span><span id="reg-atac-scale-max">—</span></div></div></section>
+        </div>
+        <aside class="rv-sidebar" aria-label="Regulatory overlays"><section class="rv-control-section"><label class="rv-query-field rv-section-cre" id="reg-section-cre-field" hidden>Section CRE<select id="reg-section-cre" aria-label="Section CRE" data-preview></select></label><div class="rv-section-heading"><h3 id="reg-linked-heading">Linked enhancers</h3><span id="reg-enhancer-count">0</span></div><div class="rv-list-actions"><button id="reg-select-enhancers" class="text-button" type="button">Select all</button><button id="reg-clear-enhancers" class="text-button" type="button">Clear</button></div><div id="reg-enhancer-list" class="rv-list"><p class="rv-list-empty">Choose a gene to load its associated enhancers.</p></div></section><section class="rv-control-section"><div class="rv-section-heading"><h3 id="reg-group-heading">Spatial groups</h3><label id="reg-group-field" class="rv-query-field" hidden><select id="reg-group-layer" aria-label="Spatial grouping"></select></label><span id="reg-group-count">0</span></div><label class="rv-filter-toggle"><input id="reg-filter-groups" type="checkbox"> Show selected groups only</label><div id="reg-domain-list" class="rv-domain-list"></div></section></aside>
+      </div>
+      <section id="reg-heatmap" class="db-panel" aria-labelledby="heatmap-heading" hidden>
+        <div class="db-heading"><h2 id="heatmap-heading">Section module heatmap</h2></div>
+        <div class="db-heatmap-scroll"><img id="section-heatmap" alt=""></div>
+      </section>
+      <section id="reg-bubbles" class="db-panel" aria-labelledby="bubble-heading" hidden>
+        <div class="db-heading"><div><h2 id="bubble-heading">Domain distribution</h2></div><button id="bubble-download" type="button" class="secondary-button small">Download bubble values</button></div>
+        <div class="db-keys"><span id="bubble-size-label">Detected · % of all spots</span><i class="db-size" data-bubble-fraction="0.001"></i>0.1% <i class="db-size" data-bubble-fraction="0.01"></i>1% <i class="db-size" data-bubble-fraction="0.1"></i>10% <span class="db-gradient db-gene" id="bubble-gene-scale"></span><span class="db-gradient db-cre" id="bubble-cre-scale"></span></div>
+        <div class="db-scroll" tabindex="0" role="region" aria-label="Domain bubble chart"><table id="bubble-table" aria-labelledby="bubble-heading"></table></div>
+        <output id="bubble-detail" aria-label="Bubble values"></output>
+
+      </section>
+    </section>
+    <div id="tissue-workspace" role="tabpanel" aria-labelledby="tissue-view-tab" hidden>
+    <section class="dataset-heading" aria-labelledby="dataset-title">
+      <div><h1 id="dataset-title">Tissue explorer</h1><p class="dataset-meta" id="dataset-meta"></p></div>
+    </section>
+
+    <section id="explorer" class="workspace" aria-label="Spatial tissue explorer">
+      <div class="viewer">
+        <div class="viewer-toolbar">
+          <div class="tool-group" role="group" aria-label="Interaction mode">
+            <button id="tool-pan" class="tool active" type="button" title="Pan and inspect (V)" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v16M2 10h16M7 5l3-3 3 3M7 15l3 3 3-3M5 7l-3 3 3 3M15 7l3 3-3 3"/></svg><span>Pan</span></button>
+            <button id="tool-lasso" class="tool" type="button" title="Draw a selection (L)" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 13.5C2 12 1 7 5 4s11-2 12 2-2 7-6 8-7 0-7 2 3 3 5 1"/></svg><span>Lasso</span></button>
+          </div>
+          <div class="tool-group zoom-tools" role="group" aria-label="Zoom controls"><button id="zoom-out" class="icon-button" type="button" title="Zoom out" aria-label="Zoom out">−</button><output id="zoom-label">Fit</output><button id="zoom-in" class="icon-button" type="button" title="Zoom in" aria-label="Zoom in">+</button><button id="fit-view" class="text-button" type="button" title="Fit tissue to view (F)">Fit</button></div>
+          <button id="export-png" class="toolbar-export" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg><span>Export PNG</span></button>
+        </div>
+        <div class="canvas-wrap" id="canvas-wrap">
+          <canvas id="spatial-canvas" tabindex="0" aria-label="Interactive section map. Drag to pan, scroll to zoom, or use Lasso to select spots."></canvas>
+          <div class="canvas-title"><span class="canvas-dot"></span><span id="canvas-layer-label">Tissue + spatial spots</span></div>
+          <div id="canvas-empty" class="canvas-empty" role="status"><div id="tissue-loader" class="loader" aria-hidden="true" hidden></div><strong id="tissue-status">Select a section</strong></div>
+          <div id="spot-tooltip" class="spot-tooltip" hidden></div>
+          <div id="canvas-hint" class="canvas-hint">Scroll to zoom <span>·</span> Drag to pan <span>·</span> Click a spot to inspect</div>
+          <div class="canvas-footer"><span id="visible-spots">— spots</span><span id="selection-indicator" hidden></span></div>
+        </div>
+      </div>
+
+      <aside class="sidebar" aria-label="Visualization controls">
+        <div class="sidebar-tabs" role="tablist" aria-label="Explorer panels"><button id="tab-markers" class="active" role="tab" aria-selected="true" aria-controls="panel-markers" data-tab="markers">Markers</button><button id="tab-regions" role="tab" aria-selected="false" aria-controls="panel-regions" data-tab="regions">Regions <span id="region-count" hidden>1</span></button><button id="tab-layers" role="tab" aria-selected="false" aria-controls="panel-layers" data-tab="layers">Layers</button></div>
+        <div class="sidebar-scroll">
+          <section id="panel-markers" class="tab-panel" role="tabpanel" aria-labelledby="tab-markers">
+            <div class="control-section"><div class="section-label">SPOT APPEARANCE</div><label class="field-label" for="color-by">Color by</label><select id="color-by"><option value="single">Single color</option><option value="domain" id="domain-option" disabled>Spatial domains</option><option value="selection">Selection</option></select>
+              <div class="two-fields"><label class="field-label">Shape<select id="marker-shape"><option value="circle">Circle</option><option value="square">Square</option></select></label><label class="field-label color-field">Spot color<input id="marker-color" type="color" value="#079b94" aria-label="Single marker color"></label></div>
+              <label class="slider-label" for="marker-size">Symbol size <output id="marker-size-value">1.0×</output></label><input id="marker-size" type="range" min="0.3" max="2.5" step="0.1" value="1">
+              <label class="slider-label" for="marker-opacity">Opacity <output id="marker-opacity-value">70%</output></label><input id="marker-opacity" type="range" min="0" max="100" step="5" value="70">
+            </div>
+            <div class="control-section" id="legend-section"><div class="section-heading"><span class="section-label">LEGEND</span><span id="legend-caption" class="muted">Spatial spots</span></div><div id="marker-legend" class="marker-legend"></div><div class="annotation-status" data-p22-tissue hidden><button type="button" class="paper-reference-button" data-open-paper-annotations>Paper annotations <span aria-hidden="true">↗</span></button></div></div>
+            <div class="control-section spot-section"><div class="section-heading"><span class="section-label">SPOT DETAILS</span><button id="clear-spot" class="quiet-button" type="button" hidden>Clear</button></div><div id="spot-details" class="inspector-empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg><p>Click a spot on the tissue<br>to inspect its coordinates.</p></div></div>
+          </section>
+
+          <section id="panel-regions" class="tab-panel" role="tabpanel" aria-labelledby="tab-regions" hidden>
+            <div class="control-section"><div class="section-label">REGION SELECTION</div><h3>Explore a part of the tissue</h3><button id="start-lasso" class="primary-button full-width" type="button">Draw a region</button><div class="selection-summary"><strong id="selected-count">0</strong><span>selected spots</span><small id="selected-percent">0% of tissue spots</small></div><div id="selection-breakdown" class="selection-breakdown"></div><p id="selection-bounds" class="field-note"></p><button id="export-selection" class="secondary-button full-width" type="button" disabled>Download selected spots · CSV</button><button id="clear-selection" class="text-button full-width clear-selection" type="button" disabled>Clear selection</button></div>
+            
+          </section>
+
+          <section id="panel-layers" class="tab-panel" role="tabpanel" aria-labelledby="tab-layers" hidden>
+            <div class="control-section"><div class="section-label">IMAGE &amp; OVERLAYS</div><div id="tissue-image-controls" hidden><label class="toggle-row"><span><strong>Tissue image</strong><small>Original microscopy image</small></span><input id="image-visible" type="checkbox"></label><div class="image-adjustments"><label class="field-label" for="image-preset">Display preset</label><select id="image-preset"><option value="soft" selected>Soft background</option><option value="original">Original image</option><option value="custom" disabled>Custom</option></select><label class="slider-label" for="image-opacity">Image opacity <output id="image-opacity-value">25%</output></label><input id="image-opacity" type="range" min="0" max="100" step="5" value="25"><label class="slider-label" for="image-brightness">Brightness <output id="image-brightness-value">105%</output></label><input id="image-brightness" type="range" min="50" max="150" step="5" value="105"><label class="slider-label" for="image-contrast">Contrast <output id="image-contrast-value">90%</output></label><input id="image-contrast" type="range" min="50" max="150" step="5" value="90"></div><div class="layer-divider"></div></div><label class="toggle-row"><span><strong>Spatial spots</strong><small>Spot or cell coordinates</small></span><input id="spots-visible" type="checkbox" checked></label></div>
+            <div class="control-section"><div class="section-label">ADDITIONAL VIEWS</div><div class="availability-row"><span>RNA / ATAC activity</span><a href="#spatial" id="tissue-open-activity">Open activity view</a></div></div>
+          </section>
+        </div>
+        <div class="sidebar-bottom"><span class="status-dot"></span><span id="coordinate-status">Image coordinates · x → / y ↓</span></div>
+      </aside>
+    </section>
+
+    <div class="spatial-next" data-p22-tissue hidden><div><h3>Explore spatial-specific enhancers</h3><p>Filter published sCREs by paper domain and specificity, then follow enhancer–gene associations.</p></div><a href="#search" class="secondary-button" data-results-tab="scre">Explore sCREs <span aria-hidden="true">→</span></a></div>
+    </div>
+    </section>
+
+    <section id="page-search" class="route-page" data-page="search" aria-labelledby="search-title" hidden>
+    <div class="page-heading"><p class="eyebrow">SPATIAL REGULATORY ELEMENTS</p><h1 id="search-title">P22 enhancers &amp; genes</h1><p>Find spatial-specific enhancers and explore their gene associations in the published P22 mouse brain results.</p></div>
+    <details class="results-panel" id="published-results" open>
+      <summary><div><span class="eyebrow">FROM THE PUBLICATION</span><h2>Published P22 eSpatial results</h2></div><div class="results-summary-right"><span class="source-tag">Author Source Data</span><svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7 5 5 5-5"/></svg></div></summary>
+      <div class="results-body">
+        <div class="results-intro"><p>Explore spatial specificity and enhancer–gene associations as distinct results.</p><div class="source-downloads"><a href="data/author_links.csv.gz" download>All links <span>↓ CSV</span></a><a href="data/author_scre.csv.gz" download>All sCREs <span>↓ CSV</span></a></div></div>
+        <div id="results-unavailable" class="inline-empty" hidden>Published data is not available in this local data package.</div>
+        <div id="results-content">
+          <div class="results-tabs" role="tablist" aria-label="Published result type"><button id="results-tab-scre" class="active" type="button" role="tab" aria-selected="true" aria-controls="scre-panel" data-published-tab="scre">Spatial-specific enhancers <span>sCREs</span></button><button id="results-tab-links" type="button" role="tab" aria-selected="false" aria-controls="links-panel" data-published-tab="links">Enhancer–gene links</button></div>
+          <section id="scre-panel" role="tabpanel" aria-labelledby="results-tab-scre">
+            <div class="scre-method"><p><strong>Paper definition:</strong> spatial specificity &gt; 0.1 and P &lt; 0.01, assigned to the maximum-specificity domain. <a href="https://www.nature.com/articles/s41467-025-60482-1" target="_blank" rel="noopener noreferrer" title="Identify spatial-specific genes and cis-regulatory elements">Hong et al. · Methods</a></p><p>These controls further filter the author’s result table; statistics are not recomputed.</p></div>
+            <form id="scre-filter-form" class="scre-filters"><label>Paper domain<select id="scre-domain"><option value="">All paper domains</option></select></label><label class="scre-peak-field">Peak (mm10)<input id="scre-peak" type="search" placeholder="Search a peak, e.g. chr13-3673" autocomplete="off" spellcheck="false"></label><label>Minimum spatial specificity<input id="scre-min-specificity" type="number" min="0" step="any" placeholder="No minimum"></label><label>Maximum P value<input id="scre-max-pvalue" type="number" min="0" max="1" step="any" value="1"></label><div class="scre-filter-actions"><button class="primary-button" type="submit">Apply</button><button id="scre-reset" class="text-button" type="button">Reset</button></div></form>
+            <div class="scre-table-heading"><div><h3>Spatial-specific CREs <span class="source-tag">Candidate CREs</span></h3><p id="scre-filter-summary">Loading published sCREs</p></div><div class="scre-heading-actions"><button type="button" class="paper-reference-button" data-open-paper-annotations>Paper annotations <span aria-hidden="true">↗</span></button><button id="export-scres" class="secondary-button small" type="button">Export filtered CSV</button></div></div>
+            <div class="table-scroll scre-table-scroll"><table class="results-table scre-table"><thead><tr><th scope="col">Peak (mm10)</th><th scope="col">Paper domain</th><th scope="col" class="numeric">Spatial specificity<small>Source fold-change</small></th><th scope="col" class="numeric">P value</th><th scope="col">Linked genes</th></tr></thead><tbody id="scre-table"></tbody></table></div><div class="pagination scre-pagination"><span id="scre-page-info"></span><div><button id="scre-prev" class="icon-button" type="button" aria-label="Previous sCRE page">←</button><button id="scre-next" class="icon-button" type="button" aria-label="Next sCRE page">→</button></div></div><p class="scre-mapping-note">Linked genes use exact peak matches to the published association table.</p>
+          </section>
+          <section id="links-panel" role="tabpanel" aria-labelledby="results-tab-links" hidden>
+          <div class="scre-method"><p>Source Data “Correlation” matches the historical spatial Fisher odds ratio divided by 10. Values are retained as published.</p><p>Gene names are restored from historical results by exact peak match; gene exports retain the published Gene field.</p><p>Independent Fisher inference reproduces all 59,125 link pairs and their historical odds ratios and P values.</p></div>
+          <div class="gene-search-row"><form id="gene-search-form" class="gene-search"><label for="gene-search">Gene</label><div class="search-input-wrap"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input id="gene-search" type="search" placeholder="Search a gene, e.g. Nrn1" autocomplete="off" spellcheck="false"></div><button class="primary-button" type="submit">Explore</button></form><span id="gene-count" class="muted"></span><button id="open-regulatory-gene" class="secondary-button small" type="button">View spatial regulation <span aria-hidden="true">↗</span></button></div>
+          <div class="results-grid"><section class="links-block" aria-labelledby="links-heading"><div class="table-heading"><div><h3 id="links-heading">Enhancer–gene links <span id="active-gene" class="gene-chip">—</span></h3><p id="links-description" class="field-note">Loading published associations</p></div><button id="download-gene" class="secondary-button small" type="button" disabled>Download gene CSV</button></div><div class="table-scroll"><table class="results-table"><thead><tr><th scope="col">Enhancer</th><th scope="col" class="numeric">Source “Correlation”</th><th scope="col" class="numeric">P value</th><th scope="col"><span class="sr-only">Inspect</span></th></tr></thead><tbody id="links-table"></tbody></table></div><div class="pagination"><span id="links-page-info"></span><div><button id="links-prev" class="icon-button" type="button" aria-label="Previous page">←</button><button id="links-next" class="icon-button" type="button" aria-label="Next page">→</button></div></div></section>
+          <section class="specificity-block" aria-labelledby="specificity-heading"><div class="table-heading"><div><h3 id="specificity-heading">Peak domain specificity</h3></div></div><div id="specificity-content" class="specificity-empty"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 32h26M10 26V14m10 12V7m10 19V18"/><circle cx="10" cy="14" r="2"/><circle cx="20" cy="7" r="2"/><circle cx="30" cy="18" r="2"/></svg><p>Select an enhancer to inspect its<br>published sCRE domain entries.</p></div></section></div>
+          </section>
+        </div>
+      </div>
+    </details>
+    <div class="search-context"><span>P22 mouse brain <i>·</i> Spatial ATAC–RNA <i>·</i> mm10</span><a href="#spatial">Open spatial viewer <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section id="page-download" class="route-page" data-page="download" aria-labelledby="download-title" hidden>
+      <div class="page-heading"><p class="eyebrow">DATA ACCESS</p><h1 id="download-title">Download</h1><p>Access published P22 eSpatial tables, recomputed links, and the aligned data for all spatial activity datasets.</p></div>
+      <div class="download-section"><div class="download-section-heading"><h2>Published eSpatial results</h2><span class="source-tag">Author Source Data</span></div><div class="download-table-wrap"><table class="download-table"><thead><tr><th>File</th><th>Description</th><th>Records</th><th>Download</th></tr></thead><tbody><tr><td><strong>Enhancer–gene links</strong><small>author_links.csv.gz</small></td><td>Unmodified Source Data: published Gene, enhancer, source score (“Correlation”), and P value.</td><td id="download-links">59,125</td><td><a href="data/author_links.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr><tr><td><strong>Spatial CRE specificity</strong><small>author_scre.csv.gz</small></td><td>Published peak–domain specificity entries and source statistics.</td><td id="download-scres">86,232</td><td><a href="data/author_scre.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr></tbody></table></div></div>
+      <div class="download-section"><div class="download-section-heading"><h2>Recomputed eSpatial results</h2><span class="source-tag">Independent Fisher inference</span></div><div class="download-table-wrap"><table class="download-table"><thead><tr><th>File</th><th>Description</th><th>Records</th><th>Download</th></tr></thead><tbody><tr><td><strong>Recomputed enhancer–gene links</strong></td><td>Fresh Fisher inference; spot and spatial-network odds ratios and P values.<small>Run historical-full-20261023-02</small></td><td>59,125 rows</td><td><a href="data/P22_historical-full-20261023-02_links.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr></tbody></table></div></div>
+      <div class="download-section"><div class="download-section-heading"><h2>P22 spatial data</h2><span class="source-tag">Tissue &amp; coordinates</span></div><div class="download-table-wrap"><table class="download-table"><thead><tr><th>File</th><th>Description</th><th>Records</th><th>Download</th></tr></thead><tbody><tr><td><strong>Spatial spots</strong><small>spots.csv.gz</small></td><td>In-tissue barcode coordinates and published spatial domains.</td><td id="download-spots">9,215</td><td><a href="data/p22-author-20261120-01/spots.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr><tr><td><strong>Tissue image</strong><small>tissue.png</small></td><td>Original P22 tissue image used in the spatial viewer.</td><td>1 image</td><td><a href="data/tissue.png" download class="download-button">PNG <span aria-hidden="true">↓</span></a></td></tr></tbody></table></div></div>
+      <div class="download-section"><div class="download-section-heading"><h2>Completed analyses</h2><span id="completed-download-summary" class="source-tag"></span></div><div class="dataset-card-actions"><a href="#browse" class="primary-button">Browse sample downloads →</a><a href="data/regulatory/20261117-79-01/completed_inputs_and_sources.csv.gz" download class="secondary-button">Input and source manifest ↓</a></div></div>
+      <div class="download-section"><div class="download-section-heading"><h2>Regulatory viewer data</h2><span class="source-tag">Aligned counts &amp; groups</span></div><div class="download-table-wrap"><table class="download-table"><thead><tr><th>File</th><th>Description</th><th>Records</th><th>Download</th></tr></thead><tbody><tr><td><strong>Spatial ATAC–RNA-seq · P22 spots</strong><small>p22_spots.csv.gz</small></td><td>Barcode coordinates, library totals, and published spatial domains.</td><td id="download-reg-p22-spots">9,215</td><td><a href="data/p22-author-20261120-01/p22_spots.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr><tr><td><strong>Slide-tags aligned cells</strong><small>melanoma_spots.csv.gz</small></td><td>Tutorial cell coordinates, library totals, and grouping layers; repeated coordinates retain all cells.</td><td id="download-reg-melanoma-spots">1,992</td><td><a href="data/regulatory/melanoma_spots.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr><tr><td><strong>Slide-tags enhancer–gene links</strong><small>melanoma_links.csv.gz</small></td><td>Enhancer–gene associations from the melanoma tutorial branch.</td><td id="download-melanoma-links">19,899</td><td><a href="data/regulatory/melanoma_links.csv.gz" download class="download-button">CSV.gz <span aria-hidden="true">↓</span></a></td></tr><tr><td><strong>MISAR-seq · E15.5-S1 · 20261023 links</strong><small>misar_links.csv.gz</small></td><td>Candidate links · 77362</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/misar_links.csv.gz" download class="download-button">Download ↓</a></td></tr><tr><td><strong>MISAR-seq · E15.5-S1 · 20261023 spots</strong><small>misar_spots.csv.gz</small></td><td>Coordinates, full-library totals and grouping labels</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/misar_spots.csv.gz" download class="download-button">Download ↓</a></td></tr><tr><td><strong>Spatial ATAC-seq · P21 links</strong><small>p21_links.csv.gz</small></td><td>Candidate links · 91152</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/p21_links.csv.gz" download class="download-button">Download ↓</a></td></tr><tr><td><strong>Spatial ATAC-seq · P21 spots</strong><small>p21_spots.csv.gz</small></td><td>Coordinates, full-library totals and grouping labels</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/p21_spots.csv.gz" download class="download-button">Download ↓</a></td></tr><tr><td><strong>Spatial ATAC-seq · non-overlap links</strong><small>p21_nonoverlap_links.csv.gz</small></td><td>Candidate links · 71519</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/p21_nonoverlap_links.csv.gz" download class="download-button">Download ↓</a></td></tr><tr><td><strong>Spatial ATAC-seq · non-overlap spots</strong><small>p21_nonoverlap_spots.csv.gz</small></td><td>Coordinates, full-library totals and grouping labels</td><td>mm10</td><td><a href="data/regulatory/20261024-0015/p21_nonoverlap_spots.csv.gz" download class="download-button">Download ↓</a></td></tr></tbody></table></div></div>
+    </section>
+
+    <section id="page-help" class="route-page" data-page="help" aria-labelledby="help-title" hidden>
+      <div class="page-heading"><p class="eyebrow">DOCUMENTATION</p><h1 id="help-title">Help</h1><p>A guide to exploring the tissue and interpreting the available eSpatial results.</p></div>
+      <section class="paper-focus"><h2>Compare spatial gene and enhancer activity</h2><div class="paper-focus-grid"><div><span>01</span><h3>Choose a dataset &amp; gene</h3><p>Open Spatial, choose a dataset, and enter a gene. Single-ATAC datasets show ATAC-derived gene activity; paired datasets show measured RNA. CUT&amp;Tag datasets show H3K27ac peak signal. RNA and ATAC views share pan, zoom, and Fit; each has its own continuous color scale.</p><a href="#spatial" class="card-link" data-reg-dataset="p22">Open dual viewer <span aria-hidden="true">→</span></a></div><div><span>02</span><h3>Select associated enhancers</h3><p>Checkboxes select one or more peaks. Original counts use full-library normalization to 10,000, with selected peaks averaged before log1p. P22 and tutorial DCA values use TF-IDF units directly; RNA uses its full DCA library. Choose Values to compare input and DCA, and Download values to save the displayed signals. A multi-peak mean is not an enhancer unit.</p></div><div><span>03</span><h3>Preview &amp; emphasize groups</h3><p>Hover a peak or group for pale outlines; check it for darker emphasis. Group selection can filter visible spots and leaves activity values unchanged. Peak outlines mark raw counts greater than zero.</p></div></div></section>
+      <section class="paper-focus"><h2>Explore the main eSpatial results</h2><div class="paper-focus-grid"><div><span>01</span><h3>Spatial domains &amp; sCREs</h3><p>Inspect tissue organization, then find spatial-specific enhancers by paper domain and source specificity.</p><a href="#search" class="card-link" data-results-tab="scre">Explore sCREs <span aria-hidden="true">→</span></a></div><div><span>02</span><h3>Enhancer–gene associations</h3><p>Connect a peak to its associated genes. The link source score (“Correlation”) and spatial specificity are separate statistics.</p><a href="#search" class="card-link" data-results-tab="links">Explore gene links <span aria-hidden="true">→</span></a></div><div><span>03</span><h3>Enhancer units &amp; combinations</h3><p>Unit membership and divergent/coherent classifications await the corresponding data. They are not inferred from the number of gene links.</p><span class="pending-tag">Data pending</span></div></div></section>
+      <div class="help-grid"><section class="help-card"><span class="help-number">01</span><h2>Browse the tissue</h2><p>In Section, choose a dataset and section, then open Tissue explorer. The map shows spatial coordinates and domain labels, with a tissue image when available. Drag to pan, scroll to zoom, and choose Fit to restore the full tissue view. Click a spot to inspect its barcode and coordinates.</p><p>Markers controls color, shape, size, and transparency. Layers controls the tissue image and spot overlay.</p><a href="#explorer" class="card-link">Open tissue explorer <span aria-hidden="true">→</span></a></section><section class="help-card"><span class="help-number">02</span><h2>Select a region</h2><p>In Tissue explorer, choose Lasso and draw around a region. Hold Shift to add another area. Regions shows the selection size and domain composition.</p><p>Download selected spots as CSV or export the current view as PNG. Clear selection resets the region.</p><div class="keyboard-hints"><span><kbd>V</kbd> Pan</span><span><kbd>L</kbd> Lasso</span><span><kbd>F</kbd> Fit</span><span><kbd>Esc</kbd> Cancel</span></div></section><section class="help-card"><span class="help-number">03</span><h2>Find gene associations</h2><p>Search contains the published P22 results. Choose Enhancer–gene links and enter a gene name such as Nrn1. Links are ordered by finite source scores. Select an enhancer to view its published domain-specific CRE entries.</p><p>Gene names are restored from historical results by exact peak match; gene exports retain the published Gene field. Download provides the unmodified Source Data tables.</p><a href="#search" class="card-link" data-results-tab="links">Search published results <span aria-hidden="true">→</span></a></section></div>
+      <section class="data-notes"><div class="download-section-heading"><h2>Data sources and interpretation</h2><button id="sources-open" class="secondary-button" type="button">Data &amp; sources</button></div><div class="data-notes-grid"><div><h3>Original tissue &amp; spots</h3><p>P22 uses its original tissue image and <span id="help-spots">9,215</span> in-tissue barcodes. The melanoma tutorial uses <span id="help-melanoma-spots">1,992</span> cells and their supplied coordinates, without an image. Coordinate units for the tutorial are not assigned a physical scale.</p></div><div><h3>Spatial domains</h3><p>The P22 section uses <span id="help-domain-count">14</span> published spatial domains.</p></div><div><h3>Published eSpatial tables</h3><p>Association and sCRE tables retain the author Source Data. The activity viewer shows RNA, CRE accessibility and spatial enhancer units.</p></div></div><div id="help-source-notes" class="help-source-notes"></div></section>
+    </section>
+
+    <footer class="page-footer"><span>© eSpatial DB <span>·</span> Spatial Epigenomics Database</span><button id="footer-sources" type="button">Huanglab@XMU <span>·</span> Data sources</button></footer>
+  </main>
+
+  <dialog id="sources-dialog" class="sources-dialog"><div class="dialog-heading"><div><p class="eyebrow">DATA PROVENANCE</p><h2>Data &amp; sources</h2></div><button id="sources-close" class="icon-button" type="button" aria-label="Close sources">×</button></div><div class="dialog-body"><p id="sources-summary"></p><ul id="source-list" class="source-list"></ul><div id="source-notes" class="source-notes"></div></div></dialog>
+  <dialog id="paper-annotations-dialog" class="sources-dialog paper-annotations-dialog"><div class="dialog-heading"><div><p class="eyebrow">PUBLICATION REFERENCE</p><h2 id="paper-annotations-title">Paper domain annotations</h2></div><button id="paper-annotations-close" class="icon-button" type="button" aria-label="Close paper annotations">×</button></div><div class="dialog-body"><p class="annotation-reference-note">The P22 map uses the published domains D0–D13.</p><div id="paper-annotations-content"></div><div class="annotation-source-links"><a id="paper-annotations-source" class="annotation-source-link" href="https://www.nature.com/articles/s41467-025-60482-1" target="_blank" rel="noopener noreferrer">Article <span aria-hidden="true">↗</span></a><a id="paper-annotations-supplement" class="annotation-source-link" target="_blank" rel="noopener noreferrer" hidden>Supplementary figures 2b <span aria-hidden="true">↗</span></a></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="no-script">JavaScript is required to explore the tissue and published results.</div></noscript>
+</body>
+</html>
