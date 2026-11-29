@@ -2,6 +2,6 @@
 
 [Open eSpatial DB](https://9drfxbsvrh-afk.github.io/eSpatial-DB/)
 
-Browse 79 sections from 11 spatial epigenomic datasets. Search by sample accession, section label, or gene symbol to open a section, inspect its assay and gene coverage, and view the same module heatmap as the full laboratory website. The downloadable CSV includes spot, gene, and enhancer–gene link counts for each section.
+Explore the P22 mouse brain section (GSM6758285, mm10) across 9,215 spots and 14 published spatial domains. The Counts viewer covers 11,538 genes. Select a gene to compare RNA expression with linked CRE accessibility, inspect the tissue image, view the module heatmap and domain distributions, or download the displayed spot values. [Spatial explorer](https://9drfxbsvrh-afk.github.io/eSpatial-DB/#spatial)
 
-The public gene index records which sections contain a gene. Spot-level signal maps and per-section result files are hosted on the laboratory server. The published P22 association and specificity tables are available through the article linked from Search.
+Search the published tables for 59,125 enhancer–gene associations and 86,232 peak–domain specificity records. The download page includes these tables, the independently recomputed links, spot coordinates and the tissue image. [Search](https://9drfxbsvrh-afk.github.io/eSpatial-DB/#search) · [Downloads](https://9drfxbsvrh-afk.github.io/eSpatial-DB/#download)
